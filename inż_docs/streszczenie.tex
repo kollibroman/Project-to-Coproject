@@ -29,16 +29,16 @@ takie jak na przykład wyszukiwarka projektów, tagi i~implementacja wewnętrzne
 {
 \selectlanguage{english}
 \begin{abstract}
-The main goal of this thesis is creation of project and implementation of application which will faciliate
-collaboration on student group projects and and attract potential investors. Field of the problem was divided into smaller
-subproblems consisting of repository hosting, sprint and task creation, recrutation process and project exploration for business. Based on subproblem definition
-unctional requirements, non-functional requirements and use cases were defined. The project assumes that there will be created client web application and server one.
-The server app was created with elements of Domain-Driven-Design and heavy usage of \textit{CQRS} \cite{CQRS}. Client app was created with
-\textit{React.js}, largely based on \textit{Material Design} specification in third version. The biggest challenge of implemetation was to handle \textit{Git} repositories appropriately,
-which demanded from Author to deeply analyze \textit{Git} documentation and work out appropriate solution to the system of repository storage. Unit, integration and acceptance in E2E formula tests were created for both applications.
-Testing consisted of for example behaviour of repository after pushing it to the server and authorization mechanism. The tests were implemented 
-using \textit{TUnit} and \textit{Playwright} frameworks. Implementation of the project was made according to previously defined requirements, the conclusions were made and possible future path was defined.
-Future path can possibly consist of project search engine, tags and implementation of internal communication system between business and project members.
+The main goal of this thesis is the design and implementation of an application that facilitates
+collaboration on student group projects and helps attract potential investors. The problem domain was divided into smaller
+subproblems, including source code repository hosting, sprint and task creation, a recruitment process, and project discovery for businesses. Based on this decomposition,
+functional requirements, non-functional requirements, and use cases were defined. The project involves creating two applications: a server-side application and a web client.
+The server-side application was implemented using elements of \textit{Domain-Driven Design} (\textit{DDD}) \cite{evans2015domain} and the \textit{CQRS} design pattern \cite{CQRS}. The client application was built with
+\textit{React.js}, based on version 3 of the \textit{Material Design} specification \cite{MaterialDesign}. The biggest challenge of the implementation was handling \textit{Git} repositories,
+which required the author to thoroughly analyze the \textit{Git} documentation and design an appropriate repository storage system. Unit, integration, and end-to-end (\textit{E2E}) acceptance tests were created for both applications.
+Testing covered, among other things, repository behavior after pushing changes to the server and authentication mechanisms. The tests were implemented
+using the \textit{TUnit} and \textit{Playwright} frameworks. The project was implemented in accordance with the defined requirements, conclusions regarding repository handling were drawn, and future development directions were outlined.
+Potential future enhancements include a project search engine, tags, and an internal communication mechanism between businesses and project members.
 \end{abstract}
 \mykeywords
 }
