@@ -14,39 +14,32 @@
 % TO DO: w abstrakcie unika się cytowań - bo abstrakty często są bytami samodzielnymi. Tak jest a APD.USOS (tam na abstrakt jest osobny formularz - bez miejsca na wykaz literatury).
 % TO DO: proszę sprawdzić, czy po zakomentowaniu cytowań z abstraktu cytowania te pojawiają się gdzieś w dalszej części pracy (finalnie powinny pojawić się w wykazie literatury)
 % TO DO: proszę postarać się, by oba abstrakty (po polsku i angielsku) zmieściły się na jednej stronie
-% Cytowania były używane wszyskie później i nie byłem do końca pewien czy jes używać czy nie
+% Cytowania były używane wszyskie później i nie byłem do końca pewien czy je używać czy nie
 % DONE
 \begin{abstract}
-Celem pracy było zaprojektowanie oraz implementacja systemu informatycznego ułatwiającej współpracę przy grupowych projektach studenckich oraz pozyskiwanie potencjalnych inwestorów.
-W dziedzinie zainteresowania wyróżniono kilka podproblemów, takich jak: hosting repozytoriów kodu źródłowego, tworzenie sprintów i~zadań, proces rekrutacji do projektów oraz możliwość odkrywania projektów przez biznes. 
-Zgodnie z tym wyróżnieniem zdefiniowano wymagania funkcjonalne i~niefunkcjonalne oraz przypadki użycia.
+Celem pracy było zaprojektowanie i~implementacja systemu informatycznego ułatwiającego współpracę przy grupowych projektach studenckich oraz pozyskiwanie potencjalnych inwestorów. 
+Wyróżniono kluczowe podproblemy: hosting repozytoriów kodu źródłowego, tworzenie sprintów i~zadań, proces rekrutacji do projektów oraz odkrywanie projektów przez biznes. Na tej podstawie określono wymagania funkcjonalne, niefunkcjonalne i~przypadki użycia.
 
-W założeniach projektowych przyjęto stworzenie dwóch aplikacji, serwerowej i~klienckiej webowej.
-Aplikację serwerową zaimplementowano zgodnie z elementami podejścia projektowego \textit{DDD} %\cite{evans2015domain} 
-z wykorzystaniem wzorca projektowego \textit{CQRS}. % \cite{CQRS}.
-Aplikację kliencką oparto o \textit{React.js} w oparciu o specyfikację \textit{Material Design} w wersji trzeciej. % \cite{MaterialDesign}. 
-Największym wyzwaniem było obsłużenie repozytoriów \textit{Git},
-co wymagało głębokiej analizy dokumentacji \textit{Git} oraz opracowania odpowiedniej struktury umożliwiającej przechowywanie tych repozytoriów.
- 
-Do obu aplikacji utworzono testy jednostkowe, integracyjne i akceptacyjne w~formule \textit{E2E}. Testowano między innymi zachowanie repozytorium po wypchnięciu na serwer oraz mechanizmy uwierzytelniania. 
-Testy zaimplementowano za pomocą narzędzi \textit{TUnit} oraz \textit{Playwright}.
-Implementację projektu zrealizowano zgodnie z~powstałymi wymaganiami, wyciągnięto wnioski na temat repozytoriów oraz zdefiniowano przyszłe kierunki rozwoju stworzonego dzieła, jak, na przykład, zbudowanie wyszukiwarka projektów, obsługa tagów i~implementacja wewnętrznego mechanizmu komunikacji między biznesem a wykonawcami projektu. 
+System podzielono na aplikację serwerową oraz webową kliencką. Aplikację serwerową zaimplementowano z~użyciem podejścia \textit{DDD} oraz wzorca \textit{CQRS},
+natomiast kliencką zbudowano w~\textit{React.js} zgodnie ze specyfikacją \textit{Material Design~3}. Największym wyzwaniem była obsługa repozytoriów \textit{Git}, co wymagało analizy dokumentacji tego narzędzia oraz opracowania odpowiedniej struktury ich przechowywania.
+
+Dla części serwerowej utworzono testy jednostkowe i~integracyjne, a~dla klienckiej akceptacyjne w~formule \textit{E2E}. Testowano m.in. zachowanie repozytorium po wypchnięciu zmian na serwer oraz mechanizmy uwierzytelniania, wykorzystując narzędzia 
+\textit{TUnit} i~\textit{Playwright}. Projekt zrealizowano zgodnie z~wymaganiami, wyciągnięto wnioski dotyczące obsługi repozytoriów oraz wskazano kierunki dalszego rozwoju, takie jak wyszukiwarka projektów, obsługa tagów i~wewnętrzny mechanizm komunikacji między biznesem a~wykonawcami.
 \end{abstract}
 \mykeywords
 
 {
 \selectlanguage{english}
-\begin{abstract} % TO DO: proszę przeredagować, by treść odpowiadała poprawionemu streszczeniu w j. polskim
-The main goal of this thesis is the design and implementation of an application that facilitates
-collaboration on student group projects and helps attract potential investors. The problem domain was divided into smaller
-subproblems, including source code repository hosting, sprint and task creation, a recruitment process, and project discovery for businesses. Based on this decomposition,
-functional requirements, non-functional requirements, and use cases were defined. The project involves creating two applications: a server-side application and a web client.
-The server-side application was implemented using elements of \textit{Domain-Driven Design} (\textit{DDD}) \cite{evans2015domain} and the \textit{CQRS} design pattern \cite{CQRS}. The client application was built with
-\textit{React.js}, based on version 3 of the \textit{Material Design} specification \cite{MaterialDesign}. The biggest challenge of the implementation was handling \textit{Git} repositories,
-which required the author to thoroughly analyze the \textit{Git} documentation and design an appropriate repository storage system. Unit, integration, and end-to-end (\textit{E2E}) acceptance tests were created for both applications.
-Testing covered, among other things, repository behavior after pushing changes to the server and authentication mechanisms. The tests were implemented
-using the \textit{TUnit} and \textit{Playwright} frameworks. The project was implemented in accordance with the defined requirements, conclusions regarding repository handling were drawn, and future development directions were outlined.
-Potential future enhancements include a project search engine, tags, and an internal communication mechanism between businesses and project members.
+\begin{abstract}
+The goal of this thesis was the design and implementation of an IT system facilitating collaboration on student group projects and attracting potential investors.
+Key subproblems were identified, including source code repository hosting, sprint and task creation, project recruitment, and project discovery for businesses. Based on these, functional and non-functional requirements as well as use cases were defined.
+
+The system was divided into a server-side application and a web client. The server-side application was implemented using \textit{Domain-Driven Design} (\textit{DDD}) and the \textit{CQRS} pattern, 
+while the client application was built with \textit{React.js} following the \textit{Material Design~3} specification. The main challenge was handling \textit{Git} repositories, which required a thorough analysis of the \textit{Git} documentation and designing an appropriate storage structure.
+
+Unit and integration tests were created for the server-side application, and end-to-end (\textit{E2E}) acceptance tests for the web client. Testing covered, among other aspects, 
+repository behavior after pushing changes to the server and authentication mechanisms, using the \textit{TUnit} and \textit{Playwright} frameworks. The system was implemented in accordance with the requirements, conclusions regarding repository handling were drawn, and future development directions were outlined, including 
+a~project search engine, tag support, and an internal communication mechanism between businesses and project contributors.
 \end{abstract}
 \mykeywords
 }
