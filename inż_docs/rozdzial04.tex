@@ -293,7 +293,7 @@ Każda komenda posiada swój handler, który jest wywoływany przez wzorzec \tex
 Warstwa dostępowa została stworzona jako API w architekturze \textit{REST} \cite{rest_redhat}. Aplikacja składa się z kilku klas kontrolerów, 
 które wywołują odpowiednie metody logiki biznesowej poprzez wzorzec \texttt{Mediator}. Każdy kontroler odpowiada za jeden moduł systemu i posiada metody, które odpowiadają na żądania HTTP,
 zwracając odpowiedni kod statusu HTTP i dane w formacie \textit{JSON}, lub sam kod statusu. W warstwie tej został również skonfigurowany Globalna klasa obsługująca wyjątki, która
-przechwytuje wszystkie wyjątki z systemu i zwraca odpowiedni kod statusu HTTP w zalezności od wyjątku. 
+przechwytuje wszystkie wyjątki z systemu i zwraca odpowiedni kod statusu HTTP w zależności od wyjątku. 
 
 \section{Aplikacja kliencka}
 Aplikacja kliencka, znajdująca się w folderze \textit{Web/ProjectCowork.App} została napisana we frameworku \texttt{React.js} za pomocą języka \texttt{Typescript}.
