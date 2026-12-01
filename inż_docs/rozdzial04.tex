@@ -123,8 +123,8 @@ konfiguracja uwierzytelniania i autoryzacji, konfiguracja zdarzeń domenowych i 
 Warstwa ta, jak wskazuje nazwa, jest odpowiedzialna za cześć typowo infrastrukturalną systemu i jest niezależna od logiki biznesowej.
 W warstwie tej znajduje się również dokładna integracja z \textit{Git}, która jest realizowana poprzez mieszankę wcześniej opisanej nakładki na bibliotekę \textit{LibGit2} i
 systemowego procesu samego systemu \textit{Git}. Wynika to z tego, że nie wszystkie funkcjonalności zostały oddane w nakładce na bibliotekę i w celu sprawnej realizacji takich komend jak \textit{push} i \textit{pull},
-wykorzystano gotowe rozwiązania istniejące w systemie kontroli wersji \textit{Git}. Pokazano to na listingach \ref{lst:kontroler_git} i \ref{lst:obsługa_żądania_git}. Listing \ref{lst:kontroler_git} pokazuje realizację od strony punktu wejściowego w interfejsie \textit{API}, gdzie 
-jest używana dynamicznie tworzona metoda w kontrolerze, która wywołuje handler komendy obsługującej żądanie. Zostało to zrealizowane w ten specyficzny sposób, ze względu na to że istniejący serwer tworzony przez \textit{Git} obsłuhuje oba typy żądań
+wykorzystano gotowe rozwiązania istniejące w systemie kontroli wersji \textit{Git}. Pokazano to na listingach \ref{lst:kontroler_git} i \ref{lst:obsługa_żądania_git}. Listing \ref{lst:kontroler_git} ilustruje realizację od strony punktu wejściowego w interfejsie \textit{API}, gdzie 
+jest używana dynamicznie tworzona metoda w kontrolerze, która wywołuje handler komendy obsługującej żądanie. Zostało to zrealizowane w ten specyficzny sposób, ze względu na to że istniejący serwer tworzony przez \textit{Git} obsługuje oba typy żądań
 automatycznie, na tej samej ścieżce dostępowej.
 \begin{lstlisting}[basicstyle=\footnotesize\ttfamily, captionpos=t, caption={Kontroler obsługujący żądania Git}, label={lst:kontroler_git}]
   public static IEndpointRouteBuilder MapGitEndpoints(this IEndpointRouteBuilder endpoints)
