@@ -5,8 +5,10 @@ Niniejsza praca miała na celu stworzenie projektu aplikacji ułatwiającej wsp�
 \section{Rezultat pracy}
 % TO DO: proszę dodać zdanie o poziomie osiągnięcia celu pracy (to, że jest jakiś rezultat jeszcze nie jest równoważne, że spełnia on cel)
 % TO DO: proszę zadbać o samotne literki na końcach linii
-Rezultatem pracy jest prototyp platformy wspierającej studentów w~prowadzeniu wspólnych projektów programistycznych. 
-System łączy funkcje zarządzania projektami i~członkami zespołu, definiowania ról i~uprawnień, planowania pracy w~sprintach, obsługi repozytoriów Git oraz publikowania ogłoszeń naboru i~przyjmowania aplikacji. W~odróżnieniu od narzędzi skupionych na pojedynczym obszarze, zaprojektowana aplikacja integruje te funkcje w~jednym systemie.
+% DONE
+Rezultatem pracy jest działający prototyp platformy wspierającej studentów w~prowadzeniu wspólnych projektów programistycznych. System łączy funkcje zarządzania projektami i~członkami zespołu, definiowania ról i~uprawnień, planowania pracy w~sprintach, obsługi repozytoriów \emph{Git} oraz publikowania ogłoszeń naboru i~przyjmowania aplikacji. W~odróżnieniu od narzędzi skupionych na pojedynczym obszarze, zaprojektowana aplikacja integruje te funkcje w~jednym systemie.
+
+Postawiony cel pracy inżynierskiej został osiągnięty w~zakresie założeń przyjętych dla prototypu --- zaimplementowany system spełnia zdefiniowane wymagania funkcjonalne, umożliwiając kompleksowe prowadzenie projektów studenckich oraz udostępnianie ich do przeglądania potencjalnym inwestorom.
 
 \section{Wnioski}
 Podczas implementacji projektu aplikacji autor poznał dokładniej podejście projektowe \textit{Domain-Driven Design}. Podejście to nie zostało wdrożone w~pełni, natomiast wykorzystano kilka jego głównych elementów, które pozwoliły na lepsze odzwierciedlenie domeny problemu. Pierwotnie planowano zastosować tę metodę ortodoksyjnie, lecz w~trakcie prac zauważono, że nadmiernie skomplikuje to proces tworzenia oprogramowania i~utrudni późniejsze utrzymanie projektu. W~podejściu tym sprawdziły się agregaty, encje oraz zdarzenia domenowe, które uzupełniają model anemiczny. Nie znaleziono natomiast odpowiedniego zastosowania dla obiektów wartości (\textit{Value Objects}), które w~tym przypadku okazały się zbędne. Zrezygnowano również z~rozbudowanych, bogatych modeli domenowych, gdyż agregaty w~zupełności wystarczyły do spójnego odwzorowania domeny i~przechowywania logiki biznesowej.

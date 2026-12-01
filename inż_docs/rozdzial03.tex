@@ -7,11 +7,11 @@ Jednak do lepszego zrozumienia istoty problemu dobrze jest stworzyć przynajmnie
 % TO DO: proszę poprawić linie związków by się nie przecinały (jest kilka, które da się narysować bez przecinania), proszę też zlikwidować niepotrzebne załamania
 \begin{figure}[ht]
     \centering
-    \includegraphics[scale=0.44]{rys03/db_koncept.pdf}
+    \includegraphics[scale=0.48]{rys03/db_koncept-1.pdf}
     \caption{Diagram koncepcyjny bazy danych}
     \label{fig:diag_klas_db}
 \end{figure}
-Wszystkie encje widniejące na diagramie zostały pokryte przez zaimplementowane klasy. Przedstawiono je, wraz z ich atrybutami oraz związkami między nimi, na diagramie widocznym na rysunku \ref{fig:diag_klas}. Finalny schemat bazy danych został wygenerowany automatycznie przez \textit{ORM} na podstawie tych klas. Na rysunku \ref{fig:wygenerowane_tabele} przedstawiono utworzone tabele, z pominięciem tych, które nie są istotne z punktu widzenia projektowania bazy danych. 
+Wszystkie encje widniejące na diagramie zostały pokryte przez zaimplementowane klasy. Przedstawiono je, wraz z ich atrybutami oraz związkami między nimi, na diagramie widocznym na rysunku \ref{fig:diag_klas}. Finalny schemat bazy danych został wygenerowany automatycznie przez \textit{ORM} na podstawie tych klas. Na rysunku \ref{fig:wygenerowane_tabele} przedstawiono utworzone dodatkowe tabele.
 
 Tabela \texttt{\_EFMigrationsHistory} jest tabelą domyślnie generowaną przez \texttt{Entity Framework Core} i przechowuje historię migracji bazy danych.
 Pozostałe tabele na rysunku są tabelami tworzonymi przez bibliotekę \texttt{Microsoft.Extensions.Identity} i przechowują informacje o użytkownikach, rolach i ich powiązaniach. Tabele te są wykorzystywane do zarządzania dostępem do systemu i jego funkcjonalnościami. 
@@ -24,17 +24,13 @@ Tabela \texttt{UserTokens} przechowuje informacje o tokenach użytkowników, a t
     \caption{Diagram klas bazy danych}
     \label{fig:diag_klas}
 \end{figure}
-
-% TO DO: proszę zrobić zrzut png z kompresją bezstratną - i nie zamieniać zrzutu na pdf, 	bo przez stratną kompresję staje się on nieczytelny 
-% TO DO: proszę o przycinanie rysunków - by nie miały białych marginesów
-% DONE
+\newpage
 \begin{figure}[!htbp]
     \centering
     \includegraphics[scale=0.5]{rys03/gen_db.png}
-    \caption{Wygenerowane tabele przez ORM} % TO DO - to chyba fragment schematu?
+    \caption{Wygenerowane dodatkowe tabele przez ORM} % TO DO - to chyba fragment schematu?
     \label{fig:wygenerowane_tabele}
 \end{figure}
-\newpage
 \section{Makiety interfejsu graficznego}
 Makiety interfejsu graficznego zostały przygotowane w narzędziu \textit{Figma}. Każdą z nich przygotowano dla widoku na komputerze o szerokości okna 1024 pikseli, w jasnym motywie aplikacji. Każdy ekran po zalogowaniu
 składa się z górnego paska z nazwą systemu, ikoną zaproszeń i przyciskiem wylogowania oraz z bocznego menu nawigacyjnego. Dane widoczne na makietach są przykładowe.
