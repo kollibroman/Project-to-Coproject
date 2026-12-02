@@ -529,9 +529,8 @@ public async Task Commits_NewestFirst_WithPaging()
 Testy akceptacyjne, w~przeciwieństwie do testów jednostkowych i~integracyjnych, koncentrują się na weryfikacji, czy system spełnia wymagania biznesowe i~oczekiwania użytkowników końcowych. 
 Testy te są zwykle przeprowadzane z~perspektywy użytkownika i~obejmują pełne scenariusze użycia aplikacji, od interakcji z~interfejsem użytkownika po weryfikację wyników w~systemie.
 Zostały one przeprowadzone w~aplikacji klienckiej, za pomocą której użytkownicy wchodzą w~interakcję z~systemem.
-Testy wykonano z~użyciem narzędzia \textit{Playwright}, które umożliwia automatyzację przeglądarki internetowej i~symulowanie działań użytkownika w~aplikacji webowej.
 
-Testy akceptacyjne zaimplementowano w~języku \textit{TypeScript} z~wykorzystaniem biblioteki \textit{Playwright Test}
+Testy wykonano z~użyciem narzędzia \textit{Playwright}, które umożliwia automatyzację przeglądarki internetowej i~symulowanie działań użytkownika w~aplikacji webowej. Zaimplementowano je w~języku \textit{TypeScript} z~wykorzystaniem biblioteki \textit{Playwright Test}
 i~przeglądarki \textit{Chromium}. Testowany jest cały system w~takiej postaci, w~jakiej jest wdrażany: baza danych,
 emulator \textit{Azure Blob Storage}, API oraz aplikacja kliencka serwowana przez \textit{nginx}. Wszystkie te usługi
 uruchamia \textit{Docker Compose} na podstawie pliku \texttt{compose.yaml}, uzupełnionego o~plik
@@ -600,7 +599,7 @@ od razu go loguje i~otwiera pulpit. Opis scenariusza zawiera tabela~\ref{tab:e2e
     \end{tabularx}
 \end{table}
 
-Implementację testu przedstawiono na listingu~\ref{lst:e2e-rejestracja}. Pole hasła jest wyszukiwane po dokładnej
+\noindent Implementację testu przedstawiono na listingu~\ref{lst:e2e-rejestracja}. Pole hasła jest wyszukiwane po dokładnej
 nazwie, ponieważ nazwa \textit{Hasło} jest też częścią nazwy pola \textit{Powtórz hasło}.
 
 \begin{lstlisting}[basicstyle=\footnotesize\ttfamily, captionpos=t, caption={Test rejestracji przez formularz}, label={lst:e2e-rejestracja}]
@@ -641,7 +640,7 @@ o~wylogowaniu przez mechanizm \texttt{BroadcastChannel} przeglądarki. Opis scen
     \end{tabularx}
 \end{table}
 
-Implementację testu przedstawiono na listingu~\ref{lst:e2e-karty}. Obie karty należą do tego samego kontekstu
+\noindent Implementację testu przedstawiono na listingu~\ref{lst:e2e-karty}. Obie karty należą do tego samego kontekstu
 przeglądarki, więc dzielą ciasteczka tak jak karty w~zwykłej przeglądarce.
 
 \begin{lstlisting}[basicstyle=\footnotesize\ttfamily, captionpos=t, caption={Test wylogowania w wielu kartach}, label={lst:e2e-karty}]
@@ -676,7 +675,7 @@ Na końcu właściciel widzi nowego członka na liście. Opis scenariusza zawier
     \end{tabularx}
 \end{table}
 
-Implementację testu przedstawiono na listingu~\ref{lst:e2e-zaproszenie}. Funkcja \texttt{openAs} tworzy osobny
+\noindent Implementację testu przedstawiono na listingu~\ref{lst:e2e-zaproszenie}. Funkcja \texttt{openAs} tworzy osobny
 kontekst przeglądarki, czyli osobny zestaw ciasteczek, i~loguje w~nim wskazanego użytkownika.
 
 \begin{lstlisting}[basicstyle=\footnotesize\ttfamily, captionpos=t, caption={Test zaproszenia z udziałem dwóch użytkowników}, label={lst:e2e-zaproszenie}]
@@ -729,7 +728,7 @@ strony, oraz czy podsumowanie sprintu na stronie projektu uwzględnia ukończone
     \end{tabularx}
 \end{table}
 
-Implementację testu przedstawiono na listingu~\ref{lst:e2e-sprint}. Pola wyboru biblioteki \textit{Mantine} mają rolę
+\noindent Implementację testu przedstawiono na listingu~\ref{lst:e2e-sprint}. Pola wyboru biblioteki \textit{Mantine} mają rolę
 \texttt{combobox}, a~lista opcji jest wyświetlana poza oknem dialogowym, dlatego funkcja \texttt{pick} najpierw klika
 pole, a~następnie opcję na całej stronie.
 
@@ -776,7 +775,7 @@ w~aplikacji strukturę katalogów, otwiera plik i~sprawdza historię commitów. 
     \caption{Scenariusz testowy: przeglądanie kodu repozytorium}
     \label{tab:e2e-repozytorium}
     \small
-    \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.5cm} >{\raggedright\arraybackslash}X@{}}
+    \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.2cm} >{\raggedright\arraybackslash}X@{}}
         \hline
         Test & \texttt{repositories.spec.ts}: \textit{po git push widać pliki, foldery, zawartość i~commity} \\ \hline
         Warunki początkowe & Repozytorium projektu, do którego wypchnięto jeden commit z~plikami \texttt{README.md} i~\texttt{src/main.ts} \\ \hline
@@ -784,9 +783,9 @@ w~aplikacji strukturę katalogów, otwiera plik i~sprawdza historię commitów. 
         Oczekiwany wynik & 1. Folder \texttt{src} jest wyświetlony przed plikiem \texttt{README.md}. \newline 2. Adres strony zawiera ścieżkę folderu i~pliku, a~na stronie widać zawartość pliku. \newline 3. Lista zawiera commit \textit{Pierwszy commit z~E2E} autorstwa \textit{E2E Tester} \\ \hline
     \end{tabularx}
 \end{table}
-
+\noindent
 Implementację testu przedstawiono na listingu~\ref{lst:e2e-repozytorium}. Funkcja \texttt{pushFiles} tworzy
-w~katalogu tymczasowym lokalne repozytorium z~podanymi plikami i~wypycha je na adres zwrócony przez API.
+w~katalogu tymczasowym lokalne repozytorium z~podanymi plikami i~wypycha je na adres zwrócony przez~API.
 
 \begin{lstlisting}[basicstyle=\footnotesize\ttfamily, captionpos=t, caption={Test przeglądania kodu i historii repozytorium}, label={lst:e2e-repozytorium}]
 test('po git push widać pliki, foldery, zawartość i commity', async ({ userPage: page, user }) => {

@@ -3,7 +3,7 @@ Niniejszy dodatek opisuje proces wdrożenia systemu na serwerze. Wdrożenie obej
 
 \section{Wdrożenie ręczne na serwerze}
 Ręczne wdrożenie systemu, bez korzystania z konteneryzacji, wymaga od administratora wcześniejszego przygotowania środowiska.
-Na serwerze muszą być zainstalowane następujące narzędzia:
+Na serwerze muszą być zainstalowane narzędzia:
 \begin{itemize}
     \item \textbf{.NET SDK 11.0} - \url{https://dotnet.microsoft.com/en-us/download/dotnet/11.0},
     \item Silnik bazy danych \textbf{PostgreSQL} - \url{https://www.postgresql.org/download/},
@@ -29,7 +29,7 @@ Po zainstalowaniu powyższych narzędzi należy wykonać następujące kroki:
 dotnet publish -c Release -o ./Publish
     \end{lstlisting}
     \item Przejść do wygenerowanego katalogu \texttt{Publish} i uruchomić aplikację serwerową poleceniem \texttt{dotnet ProjectCowork.Api.dll} (w środowisku produkcyjnym zaleca się skonfigurowanie jej jako usługi systemowej, np. \texttt{systemd}). Przy pierwszym uruchomieniu aplikacja automatycznie utworzy bazę danych i wykona migracje.
-    \item Przejść do katalogu aplikacji klienckiej \texttt{/src/Web/ProjectCowork.App}, skonfigurować w pliku środowiskowym (np. \texttt{.env}) adres URL do API, najlepiej http://localhost:5000, a następnie zainstalować zależności i zbudować wersję produkcyjną:
+    \item Przejść do katalogu aplikacji klienckiej \texttt{/src/Web/ProjectCowork.App}, skonfigurować w pliku środowiskowym (np. \texttt{.env}) adres URL do API, najlepiej http://localhost:5000, a~następnie zainstalować zależności i zbudować wersję produkcyjną:
     \begin{lstlisting}[language=bash]
         npm install
         npm run build
@@ -61,7 +61,7 @@ Wdrożenie systemu z wykorzystaniem Docker-compose w przeciwieństwie do ręczne
 tego, czy serwer posiada zainstalowanego Docker-a.
 W celu wdrożenia aplikacji w taki sposób, należy tylko zmienić konfigurację w pliku \texttt{appsettings.json}:
 \begin{enumerate}
-    \item W sekcji \texttt{Integrations:Email}, należy ustawić odpowiednie dane serwera SMTP w polach \texttt{Host}, \texttt{Port}, \texttt{Username} oraz \texttt{Password}.
+    \item W sekcji \texttt{Integrations:Email}, należy ustawić odpowiednie dane serwera SMTP w~polach \texttt{Host}, \texttt{Port}, \texttt{Username} oraz \texttt{Password}.
     \item Jeżeli aplikacja będzie korzystać z Blob storage w chmurze Azure, należy ustawić odpowiednie dane w polach \texttt{Integrations:BlobStorage:ConnectionString} oraz \texttt{ContainerName}. W przeciwnym wypadku, jeżeli aplikacja będzie korzystać z emulatora Azurite, z gotowymi ustawieniami. 
 \end{enumerate}
 Następnie, wystarczy w terminalu serwera wykonać polecenie:

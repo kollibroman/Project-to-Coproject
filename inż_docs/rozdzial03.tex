@@ -11,9 +11,9 @@ Jednak do lepszego zrozumienia istoty problemu dobrze jest stworzyć przynajmnie
     \caption{Diagram koncepcyjny bazy danych}
     \label{fig:diag_klas_db}
 \end{figure}
-Wszystkie encje widniejące na diagramie zostały pokryte przez zaimplementowane klasy. Przedstawiono je, wraz z ich atrybutami oraz związkami między nimi, na diagramie widocznym na rysunku \ref{fig:diag_klas}. Finalny schemat bazy danych został wygenerowany automatycznie przez \textit{ORM} na podstawie tych klas. Na rysunku \ref{fig:wygenerowane_tabele} przedstawiono utworzone dodatkowe tabele.
+Wszystkie encje widniejące na diagramie zostały pokryte przez zaimplementowane klasy. Przedstawiono je, wraz z ich atrybutami oraz związkami między nimi, na diagramie widocznym na rysunku \ref{fig:diag_klas}. Finalny schemat bazy danych został wygenerowany automatycznie przez \textit{ORM} na podstawie tych klas. 
 
-Tabela \texttt{\_EFMigrationsHistory} jest tabelą domyślnie generowaną przez \texttt{Entity Framework Core} i przechowuje historię migracji bazy danych.
+Na rysunku \ref{fig:wygenerowane_tabele} przedstawiono dodatkowe tabele utworzone w schemacie. Tabela \texttt{\_EFMigrationsHistory} jest tabelą domyślnie generowaną przez \texttt{Entity Framework Core} i przechowuje historię migracji bazy danych.
 Pozostałe tabele na rysunku są tabelami tworzonymi przez bibliotekę \texttt{Microsoft.Extensions.Identity} i przechowują informacje o użytkownikach, rolach i ich powiązaniach. Tabele te są wykorzystywane do zarządzania dostępem do systemu i jego funkcjonalnościami. 
 Tabela \texttt{UserEntity} dziedziczy po klasie \texttt{IdentityUser} i przechowuje informacje o użytkownikach systemu. Tabela \texttt{RoleEntity} dziedziczy po klasie \texttt{IdentityRole} i przechowuje informacje o rolach w systemie. Tabela \texttt{UserRoles} jest tabelą łączącą użytkowników z rolami i przechowuje informacje o przypisanych rolach do użytkowników. Tabela \texttt{UserClaims} przechowuje informacje o roszczeniach użytkowników, a tabela \texttt{UserLogins} przechowuje informacje o logowaniach użytkowników. 
 Tabela \texttt{UserTokens} przechowuje informacje o tokenach użytkowników, a tabela \texttt{RoleClaims} przechowuje informacje o rolach.
@@ -33,7 +33,7 @@ Tabela \texttt{UserTokens} przechowuje informacje o tokenach użytkowników, a t
 \end{figure}
 \section{Makiety interfejsu graficznego}
 Makiety interfejsu graficznego zostały przygotowane w narzędziu \textit{Figma}. Każdą z nich przygotowano dla widoku na komputerze o szerokości okna 1024 pikseli, w jasnym motywie aplikacji. Każdy ekran po zalogowaniu
-składa się z górnego paska z nazwą systemu, ikoną zaproszeń i przyciskiem wylogowania oraz z bocznego menu nawigacyjnego. Dane widoczne na makietach są przykładowe.
+składa się z górnego paska z nazwą systemu, ikoną zaproszeń i~przyciskiem wylogowania oraz z bocznego menu nawigacyjnego. Dane widoczne na makietach są przykładowe.
 Docelowo w samej aplikacji dostępny będzie również ciemny motyw, który będzie można włączyć z poziomu panelu konta użytkownika.
 Makiety stworzone od razu weług docelowego stylu aplikacji, zgodnego ze specyfikacją \textit{Material Design} w wersji 3.0. W aplikacji klienckiej do tego zastosowano 
 bibliotekę \textit{Mantine}, która jest zgodna z tym style oraz udostępnia wiele gotowych komponentów, co ułatwia implementację.
@@ -63,7 +63,7 @@ Na rysunku \ref{fig:makieta_logowanie_rejestracja} przedstawiono makiety ekranó
 \end{figure}
 Z poziomu strony głównej, użytkownik może przejść do listy projektów, w których uczestniczy (niezależnie od roli), do projektów w których nieuczestniczy (sekcja odkryj) i dostępnych ofert współpracy przy projektach.
 Dodatkowo, z poziomu menu bocznego użytkownik może przejść do panelu ze swoim kontem, w którym może połączyć się do swojego konta na platformie \textit{Github} za pomocą tokena.
-Na panelu również pokazano możliwość modyfikacji motywu systemu i panel z zaproszeniami do projektów, które użytkownik może przyjąć bądź odrzucić. Makietę tą pokazano na rysunku \ref{fig:makieta_konto}.
+Na panelu również pokazano możliwość modyfikacji motywu systemu i~panel z zaproszeniami do projektów, które użytkownik może przyjąć bądź odrzucić. Makietę tą pokazano na rysunku \ref{fig:makieta_konto}.
 \begin{figure}[!htbp]
     \centering
     \includegraphics[width=0.88\textwidth]{rys03/makiety/19_konto.pdf}
@@ -110,8 +110,8 @@ Kolejną zakładka na stronie projektu jest sekcja związana ze sprintami i zada
 Z tego poziomu użytkownik może również stworzyć nowy sprint lub zadanie. Pokazano to na rysunku \ref{fig:makieta_sprinty_zadania}a, a okno tworzenia zadania na rysunku \ref{fig:makieta_sprinty_zadania}c.
 Z poziomu tego widoku, użytkownik może zobaczyć ile zadań zostało zrealizowanych, ile jest do zrobienia i ile jest w trakcie.
 Z zakładki sprintów, użytkownik może przejść do szczegółów danego sprintu pokazanego na rysunku \ref{fig:makieta_sprinty_zadania}b
-Z tego poziomu zadania można również grupować według ich statusu i tak jak w poprzednim rysunku, można zarządzać ich statusami. Dostępna jest również edycja sprintu, usunięcie go i dodanie nowych zadań do niego.
-\begin{figure}[!htbp]
+Z tego poziomu zadania można również grupować według ich statusu i tak jak w poprzednim rysunku, można zarządzać ich statusami. Dostępna jest również edycja sprintu, usunięcie go i~dodanie nowych zadań do niego.
+\begin{figure}[htb]
     \centering
     \begin{tabular}{ll}
         a) & b) \\
@@ -125,11 +125,11 @@ Z tego poziomu zadania można również grupować według ich statusu i tak jak 
     \caption{Makiety: a) strony projektu z zakładką sprintów i zadań, b) strony sprintu, c) okna tworzenia zadania}
     \label{fig:makieta_sprinty_zadania}
 \end{figure}
-Poza zakładkami repozytoriów i sprintów, użytkownik może również przejść do zakładki ogłoszeń, w której znajdują się wszystkie ogłoszenia związane z danym projektem.
+Poza zakładkami repozytoriów i sprintów, użytkownik może również przejść do zakładki ogłoszeń, w której znajdują się wszystkie ogłoszenia związane z~danym projektem.
 Z poziomu tej zakładki użytkownik może również stworzyć nowe ogłoszenie, które będzie widoczne dla wszystkich użytkowników, którzy nie są członkami projektu. Pokazano to na rysunku \ref{fig:makieta_projekt_ogloszenia}.
 Z tego poziomu, użytkownik może zobaczyć zgłoszenia na dane ogłoszenie, które zostały złożone i na ich podstawie wybrać pożądaną osobę. Ogłoszenia również można edytować i ustawiać ich statusy (aktywne, nieaktywne).
 Istnieje także możliwość grupowania ogłoszeń zgodnie z ich statusem oraz dodawanie nowych.
-\begin{figure}[!htb]
+\begin{figure}[htb]
     \centering
     \includegraphics[width=0.88\textwidth]{rys03/makiety/09_projekt_ogloszenia.pdf}
     \caption{Makieta strony projektu z zakładką ogłoszeń}
@@ -138,7 +138,7 @@ Istnieje także możliwość grupowania ogłoszeń zgodnie z ich statusem oraz d
 
 Ostatnią dostępną zakładką na stronie projektu jest zakładka członków i ról. Jej makieta znajduje się na rysunku \ref{fig:makieta_czlonkowie_role}a.
 Z jej poziomu można definiować role w projekcie i przypisywać je do członków projektu. Każda rola ma dedykowane uprawnienia, które można zdefiniować zgodnie z makietą na rysunku \ref{fig:makieta_czlonkowie_role}b.
-\begin{figure}[!htbp]
+\begin{figure}[htb]
     \centering
     \begin{tabular}{ll}
         a) & b) \\
@@ -151,7 +151,7 @@ Z jej poziomu można definiować role w projekcie i przypisywać je do członkó
 \end{figure}
 
 Po przejściu przez stronę projektów, użytkownik może przejść do sekcji odkrywania projektów widocznej na rysunku \ref{fig:makieta_odkryj}a.
-Na tej stronie użytkownik może przeglądać wszystkie projekty, w których nie uczestniczy i do których być może może aplikować.
+Na tej stronie użytkownik może przeglądać wszystkie projekty, w~których nie uczestniczy i do których być może może aplikować.
 Z poziomu tej strony użytkownik może przejść do podglądu danego projektu (rysunek \ref{fig:makieta_odkryj}b), na którym znajdują się oferty wystawione przez jego członków. Z poziomu tej strony można na taką ofertę aplikować. 
 \begin{figure}[!htb]
     \centering
@@ -167,7 +167,7 @@ Z poziomu tej strony użytkownik może przejść do podglądu danego projektu (r
 
 Ostatnią dostępną stroną z poziomu strony głównej jest strona z ofertami współpracy, pokazana na rysunku \ref{fig:makieta_oferty}a. Z poziomu tej strony użytkownik może przeglądać wszystkie oferty współpracy, które zostały wystawione przez członków projektów.
 Z jej poziomu można również aplikować na daną ofertę, co widać na rysunku \ref{fig:makieta_oferty}b.
-\begin{figure}[!htb]
+\begin{figure}[htb]
     \centering
     \begin{tabular}{ll}
         a) & b) \\
@@ -179,7 +179,7 @@ Z jej poziomu można również aplikować na daną ofertę, co widać na rysunku
     \label{fig:makieta_oferty}
 \end{figure}
 
-\newpage
+
 Osobny widok przygotowano dla użytkowników z kontem biznesowym. Po zalogowaniu trafiają oni na pulpit przedstawiony na rysunku \ref{fig:makieta_biznes}a.
 Firma nie należy do żadnego projektu, dlatego w bocznym menu zamiast pozycji \textit{Projekty} znajduje się strona odkrywania projektów.
 Z poziomu pulpitu przedstawiciel firmy może przejść do tej strony lub do ustawień konta firmy. Poniżej znajduje się lista najnowszych projektów na platformie,
@@ -187,7 +187,7 @@ z której można od razu przejść do podglądu wybranego projektu, przedstawion
 W odróżnieniu od widoku zwykłego użytkownika podgląd ten nie zawiera ogłoszeń. Firma widzi wyłącznie opis projektu oraz dane kontaktowe zespołu, czyli adres e-mail i numer telefonu,
 dzięki którym może bezpośrednio nawiązać współpracę z twórcami projektu.
 
-\begin{figure}[!htb]
+\begin{figure}[htb]
     \centering
     \begin{tabular}{ll}
         a) & b) \\
